@@ -1,0 +1,18 @@
+[
+  {
+    "id": "INC1001",
+    "title": "User locked out before payroll deadline",
+    "description": "Finance user is blocked from signing in and payroll processing is due today."
+  },
+  {
+    "id": "INC1002",
+    "title": "Shared mailbox calendar issue",
+    "description": "Team cannot see updates in the project mailbox calendar."
+  },
+  {
+    "id": "INC1003",
+    "title": "VPN unable to connect",
+    "description": "Remote user receives an error when connecting to VPN."
+  }
+]
+

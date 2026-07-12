@@ -1,0 +1,18 @@
+[project]
+name = "ai-automation-lab"
+version = "0.1.0"
+description = "Practical Python lab for AI-assisted business automation workflows."
+requires-python = ">=3.10"
+authors = [
+  { name = "Gobind Gahir" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+keywords = ["ai", "automation", "python", "workflow", "it-operations"]
+
+[project.scripts]
+ai-automation-lab = "ai_automation_lab.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

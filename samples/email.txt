@@ -1,0 +1,7 @@
+Subject: Migration Readiness Follow-Up
+
+The pilot migration completed successfully for the first group of users. The team found one issue with mailbox delegation that needs attention before the next wave.
+
+Please review the delegation report and confirm remediation owners.
+Follow up with the messaging team before Friday.
+
